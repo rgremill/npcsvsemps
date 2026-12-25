@@ -19,7 +19,7 @@ There are ten waves and three boss fights, and a Super EMP for when it all gets 
 ## Getting started
 
 1. Plug a joystick into the LEFT CONTROLLER jack. The game is for one player.
-2. With the power off, insert the cartridge. Then turn the power on. The title screen appears. The line below the title takes turns showing **PRESS FIRE** and the starting wave, **WAVE 1**.
+2. With the power off, insert the cartridge. Then turn the power on. The title screen appears, with a slow, dark bass line and bursts of static. The line below the title takes turns showing **PRESS FIRE** and the starting wave, **WAVE 1**.
 3. To begin on another wave, press GAME SELECT, or push the joystick right or left, until the wave you want is showing. You can start on any wave from 1 to 10. Pushing left from wave 1 takes you straight to wave 10.
 4. Press the red button. You begin with three lives and one Super EMP.
 5. Let go of the red button once. From then on, press it to fire.
@@ -236,12 +236,13 @@ After about three seconds, PRESS FIRE appears. Press the red button to play agai
 
 | Sound | What it means |
 |---|---|
+| A slow, dark bass line with bursts of static | The title screen. It stops when you press the red button to start. |
 | A whine that climbs | Your EMP is on its way up |
 | A quick chirp | Your EMP hit someone. You also hear it when you hit a boss that is still red, which does nothing. |
 | A crack and a deep, falling thump | A Super EMP went off |
 | A small, fading chirp | A Super NPC pulled in another phone user |
 | A dull crackle | Your EMP hit the purple wall and did nothing |
-| A burst of static | The next wave is coming, or a Signal Surge is on its way |
+| A burst of static during a game | The next wave is coming, or a Signal Surge is on its way |
 | A quick rising chime | One of the Awake got across |
 | A low rumble | You lost a life |
 | A low tone that climbs | Your score reached 125 and a lost life came back |
@@ -278,7 +279,7 @@ On a Mac laptop or a compact keyboard, you may need to hold `fn` with F1 or F2.
 
 ## About
 
-Build 24, 2026-12-25. For NTSC televisions.
+Build 25, 2026-12-25. For NTSC televisions.
 
 Designed by Robert Gremillion.
 

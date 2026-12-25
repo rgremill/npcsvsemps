@@ -43,7 +43,7 @@ Download `bin/npcsvsemps.bin` and open it in [Stella](https://stella-emu.github.
 
 ## Version
 
-Build 24, 2026-12-25.
+Build 25, 2026-12-25.
 
 ## About
 
