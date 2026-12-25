@@ -12,7 +12,7 @@ They come in ones, twos and threes. Gray faces, blank stares, thumbs tapping. Ev
 
 You have a launcher and all the EMPs you can fire. One pulse kills the phone and wakes the person holding it. That is the easy part.
 
-Now some of the people you woke are out there in the crowd. They are bright green, their hands are in the air, and they keep wandering in front of your launcher to say thank you. Do not shoot them.
+Now some of the people you woke are out there in the crowd. They are bright green, their hands are in the air, and they are running to your side, straight across your line of fire. Do not shoot them.
 
 There are ten waves and three boss fights, and a Super EMP for when it all gets too much.
 
@@ -56,7 +56,7 @@ There are ten waves and three boss fights, and a Super EMP for when it all gets 
 7. **Defense line.** Do not let phone users reach it.
 8. **Launcher.** This is you.
 9. **Hearts.** One for each life you have left.
-10. **Bombs.** One for each Super EMP you have stored.
+10. **Bomb.** The number beside it is how many Super EMPs you have stored. It turns gray at zero.
 
 ## Firing EMPs
 
@@ -70,16 +70,16 @@ There are ten waves and three boss fights, and a Super EMP for when it all gets 
 
 ![A Super EMP sweeping up the screen in wave 10](../images/npcsvsemps-super-emp.png)
 
-One Super EMP wakes every phone user on the screen, even a Super NPC. You score a point for each. It also takes two hits off a boss.
+One Super EMP wakes every phone user on the screen, even a Super NPC. You score a point for each. It also takes two hits off a boss, but it cannot finish the Network.
 
 - **To set one off, push the joystick down.** You can do it while moving, while firing, and while an EMP is in the air. Let go of down before you use another.
-- **You start with one and can store three.** Any you have left go with you to the next wave.
+- **You start with one and can store five.** Any you have left go with you to the next wave.
 - **It will not go to waste on an empty screen.** If there is no phone user to wake, you keep it.
 - **It spares the Awake.** A Super EMP never harms green people, and nobody it wakes turns green.
 
 One gold lightning bolt falls in each of waves 1 to 9. There are three things you can do with it:
 
-- **Catch it.** Be under it when it reaches the defense line, with the red button **released**. You store one more Super EMP. If you already have three, catching it does nothing.
+- **Catch it.** Be under it when it reaches the defense line, with the red button **released**. You store one more Super EMP. If you already have five, catching it does nothing.
 - **Shoot it.** It goes off right there, and does not use up a stored one.
 - **Let it go.** Missing it costs you nothing.
 
@@ -104,11 +104,11 @@ From wave 2 on, waking a whole group can turn its last person green. They stay o
 
 ![From left to right: how a person turns green, and the lightning bolt](npcsvsemps-special.png)
 
-- **First they shimmer.** For about a second after you wake them, EMPs pass straight through.
-- **Then they are solid.** Hit one with an EMP and you lose a life. You score nothing.
-- **They get in your way.** The Awake drift in front of your launcher, then step aside for almost a second, then drift back. When there are two, they step aside together. From wave 5 on they follow you faster.
+- **First they are blue.** For a little under a second after you wake them, EMPs pass straight through.
+- **Green means do not shoot.** Hit one with an EMP and you lose a life. You score nothing.
+- **They run for your side.** The Awake weave back and forth across your aiming line as they come, and from time to time they dash ahead of the crowd. EMPs pass through them during a dash.
 - **They never step into an EMP that is already in the air.** If you hit one, they were already in the way when you fired.
-- **Let one cross the defense line and you score one point.**
+- **Let one cross the defense line and you score one point.** The line and your hearts flash green, and you hear a chime.
 - **A Super EMP leaves them alone.**
 
 Not everyone turns green:
@@ -118,7 +118,7 @@ Not everyone turns green:
 - There are never more than two walking at once.
 - Nobody turns green if they were the last phone user in the wave.
 
-Everyone else you wake flashes in another bright color with their arms down, then leaves. EMPs pass through them.
+Everyone else you wake leaves in another bright color, with their arms down. EMPs pass through them. When you hit someone in a group, the whole group glows in that color for a moment. The others are still on their phones.
 
 ## Runners
 
@@ -141,6 +141,17 @@ A Super NPC has a **red phone** and turns up twice in each of waves 5 to 9. It d
 
 People woken together with a Super do not turn green. If you clear one of its ranks one person at a time, the last one can.
 
+## Signal Surge
+
+![A Signal Surge in wave 4, with the lightning bolt ahead of the wall](../images/npcsvsemps-surge.png)
+
+Once in wave 4 and once in wave 8, you hear a burst of static and the walls turn gray. A lightning bolt falls, and right behind it comes a **purple wall**: three trios that ordinary EMPs cannot wake. Your shots only crackle against them.
+
+- **A Super EMP wakes the wall.** Set off a stored one, or shoot the bolt while the wall is on the screen. You score a point for each person it wakes.
+- **You can catch the bolt first** and then set it off yourself.
+- **Break the front of the wall and the rest falls apart.** Any rank of it still to come arrives as an ordinary trio.
+- **If the wall reaches the defense line, it costs one life in all.** The rest of it turns gray and leaves, and you score nothing for it.
+
 ## The bosses
 
 ![The Influencer, with a follower on the way down](../images/npcsvsemps-influencer.png)
@@ -156,31 +167,31 @@ Three times in the game, a giant phone user patrols the top of the screen and se
 
 - **The bar under the boss shows the hits it has left.**
 - **A boss turns red when it is hit.** For a little under half a second, more EMPs do nothing.
-- **A Super EMP takes two hits,** even while the boss is red.
+- **A Super EMP takes two hits,** even while the boss is red. It can finish the Influencer, but not the Network. You must land the last hits on the Network with ordinary EMPs.
 - **The followers keep coming** until the boss wakes up. Each rank of them that reaches the defense line costs a life as usual.
 - **Watch for green.** Clear one of the Network's pairs and the last person can turn green. The Influencer sends only solos, so nobody does.
 - **Waking a boss scores one point and gives you back one life,** up to three.
 
 ## The ten waves
 
-Each wave marches faster than the one before, except wave 4, which slows down to the speed of wave 2 to let you catch your breath. In wave 1 a rank takes about 8 seconds to reach the defense line. In wave 9 it takes about 3 and a half.
+Each wave marches faster than the one before, except wave 4, which slows down to the speed of wave 2. In wave 1 a rank takes about 8 seconds to reach the defense line. In wave 9 it takes about 3 and a half.
 
 | Wave | Phone users | New in this wave |
 |---|---|---|
 | 1 | 10 | Solos and pairs |
 | 2 | 21 | Trios, and the first of the Awake |
 | 3 | 24 | Runners, then **the Influencer** |
-| 4 | 21 | A breather |
+| 4 | 30 | A slower march, and the first **Signal Surge** |
 | 5 | 35 | The Super NPC, and zigzaggers |
 | 6 | 47 | Split pairs, then **the Influencer returns** |
 | 7 | 57 | No new faces, just more of them |
-| 8 | 71 | More again |
+| 8 | 77 | The second **Signal Surge** |
 | 9 | 94 | The longest march |
 | 10 | None | **The Network** |
 
 The numbers do not include bosses, or anyone a boss or a Super NPC brings in.
 
-A wave is over when every rank has been awakened or has gone past you, any of the Awake have crossed, and any boss is awake. Once the last phone user is gone, the Awake hurry the rest of the way. There is a pause of about a second before the next one. You cannot fire during the pause, but you can move, and you start the next wave wherever you stop.
+A wave is over when every rank has been awakened or has gone past you, any of the Awake have crossed, and any boss is awake. Once the last phone user is gone, the Awake hurry the rest of the way. Then the field empties, static crackles, and the number of the next wave fills the screen for over a second. You cannot fire during the break, but you can move, and you start the next wave wherever you stop.
 
 ## Scoring
 
@@ -196,16 +207,26 @@ A wave is over when every rank has been awakened or has gone past you, any of th
 
 ## Lives and the end of the game
 
-You start with three lives and can never have more than three. The only way to get one back is to wake a boss.
+You start with three lives and can never have more than three.
+
+**You get a lost life back when:**
+
+- You wake a boss.
+- Your score reaches **125**. This happens once a game. Your hearts and the defense line glow in warm colors while a low tone climbs. If you still have all three lives, you get nothing extra.
 
 **You lose a life when:**
 
 - A rank reaches the defense line with phone users still in it. It costs one life, whether one is left or all three.
 - You hit one of the Awake with an EMP.
+- A Signal Surge reaches the defense line. The whole wall costs one life.
 
 **You do not lose a life when** one of the Awake or a lightning bolt reaches the line.
 
-The walls flash red each time you lose a life. Lose all three and the game is over. GAME OVER takes turns with your final wave and score at the top of the screen.
+The walls flash red each time you lose a life. Lose all three and the game is over.
+
+![The end of a game in wave 5, with only the phones still in color](../images/npcsvsemps-lost.png)
+
+**When you lose, the color drains away.** The walls go from red to gray, and the people turn gray from the top of the screen down. Even the Awake go back to their phones. After about a second, the glow of the phones is the only color left. GAME OVER takes turns with your final wave and score at the top of the screen.
 
 Wake the Network and you win. YOU WIN takes turns with your score, and a crowd of awakened people parades past in full color.
 
@@ -219,7 +240,11 @@ After about three seconds, PRESS FIRE appears. Press the red button to play agai
 | A quick chirp | Your EMP hit someone. You also hear it when you hit a boss that is still red, which does nothing. |
 | A crack and a deep, falling thump | A Super EMP went off |
 | A small, fading chirp | A Super NPC pulled in another phone user |
+| A dull crackle | Your EMP hit the purple wall and did nothing |
+| A burst of static | The next wave is coming, or a Signal Surge is on its way |
+| A quick rising chime | One of the Awake got across |
 | A low rumble | You lost a life |
+| A low tone that climbs | Your score reached 125 and a lost life came back |
 | A long rising tone | You woke a boss |
 | A rising tune | You won |
 | A falling tune | The game is over |
@@ -227,19 +252,19 @@ After about three seconds, PRESS FIRE appears. Press the red button to play agai
 ## Tips for staying awake
 
 - **Look before you hold.** Holding the red button is fine in wave 1. Once green people are about, it will cost you lives.
-- **Wait for the gap.** When the Awake step aside, you have almost a second to fire up the open lane. Then they come back.
+- **Watch the rhythm.** The Awake cross your aiming line about once a second. Fire just after they pass.
 - **Choose who you finish.** The last person in a group is the one who turns green. Solos and Runners never do.
-- **Use the shimmer.** For about a second after a group is cleared, you can fire right through the person you just woke.
-- **Do not waste shots.** A miss has to fly all the way off the top before you can fire again. A hit reloads almost at once.
+- **Use the blue.** Until the person you just woke turns green, EMPs pass through.
+- **Keep a Super EMP for waves 4 and 8.** If you have none when the static starts, catch the bolt or shoot it once the purple wall is on the screen.
+- **Do not waste shots.** A miss has to leave the screen before you can fire again.
 - **Go for the Super first.** Hit it high, chase it, and hit it again within two seconds. The bigger its crowd, the more points the second hit is worth.
-- **Let go for the bolt.** Get under it early and take your thumb off the red button before it lands.
-- **Full up? Shoot the bolt.** With three Super EMPs stored, catching another gains you nothing. Shoot it when the screen is crowded.
+- **Let go for the bolt.** Get under it early and release the red button before it lands.
 - **Finish what you start.** One person left in a rank costs the same life as three.
-- **Save Super EMPs for the bosses.** Three of them take six hits off the Network, and wake its followers without turning anyone green.
+- **Soften up the Network.** Three Super EMPs take it from eight hits to two and wake its followers without turning anyone green. Finish it with ordinary EMPs.
 
 ## Playing in the Stella emulator
 
-The game runs in Stella, a free Atari 2600 emulator. Open `npcsvsemps.bin` and use these keys:
+Open `npcsvsemps.bin` in Stella, a free Atari 2600 emulator, and use these keys:
 
 | Key | Atari control |
 |---|---|
@@ -249,11 +274,11 @@ The game runs in Stella, a free Atari 2600 emulator. Open `npcsvsemps.bin` and u
 | F1 | GAME SELECT |
 | F2 | GAME RESET |
 
-On a Mac laptop or a compact keyboard, you may need to hold `fn` while you press F1 or F2.
+On a Mac laptop or a compact keyboard, you may need to hold `fn` with F1 or F2.
 
 ## About
 
-Build 16, 2026-12-24. For NTSC televisions.
+Build 24, 2026-12-25. For NTSC televisions.
 
 Designed by Robert Gremillion.
 

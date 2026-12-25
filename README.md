@@ -8,16 +8,20 @@ A fixed shooter for the Atari 2600, in 8K. Wake people up from their phones, the
 
 - Ranks of gray people, all staring at their phones, march down the screen toward your defense line.
 - Fire EMPs from the launcher at the bottom. Each hit wakes one person. Only one EMP can be in the air at a time.
-- From wave 2, waking a whole group can turn its last person green. The Awake wander in front of your launcher, and shooting one costs a life. Let one cross the line and you score a point.
+- From wave 2, waking a whole group can turn its last person green. The Awake run for your side of the line, weaving through your aim on the way. Shooting one costs a life. Let one get across and you score a point.
 - Runners, with orange phones, sprint sideways.
 - The Super NPC, with a red phone, pulls new phone users into the ranks beside it. The first hit breaks the spell, and a second wakes it and its crowd.
-- A Super EMP wakes every phone user on the screen. You start with one and can store three. Catch a falling lightning bolt to earn another, or shoot it to set it off.
-- There are ten waves and three boss fights. You can start on any wave. Wake the Network in wave 10 to win.
-- You have three lives. Each rank that gets through costs one, and waking a boss gives one back.
+- A Super EMP wakes every phone user on the screen. You start with one and can store five. Catch a falling lightning bolt to earn another, or shoot it to set it off.
+- In waves 4 and 8, a Signal Surge sends down a wall of purple phones that ordinary EMPs cannot wake. Have a Super EMP ready, or shoot the falling bolt once the wall is on the screen.
+- There are ten waves and three boss fights. You can start on any wave. Wake the Network in wave 10 to win. Super EMPs can weaken it, but only ordinary EMPs can finish it.
+- You have three lives. Each rank that gets through costs one, and waking the Influencer or reaching 125 points gives one back.
+- Lose them all and the color drains out of the screen. Only the glow of the phones is left.
 
 ![One of the Awake steps into the aiming line](images/npcsvsemps-play.png)
 ![A Super NPC with its crowd](images/npcsvsemps-super.png)
+![A Signal Surge: only a Super EMP wakes the purple wall](images/npcsvsemps-surge.png)
 ![The Network, the last boss](images/npcsvsemps-network.png)
+![When you lose, only the phones keep their color](images/npcsvsemps-lost.png)
 
 ## Manual
 
@@ -39,7 +43,7 @@ Download `bin/npcsvsemps.bin` and open it in [Stella](https://stella-emu.github.
 
 ## Version
 
-Build 16, 2026-12-24.
+Build 24, 2026-12-25.
 
 ## About
 
